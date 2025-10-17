@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de registro</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <div class="card">
+    <h1>Formulario de registro</h1>
+
+    <form action="https://" method="post" enctype="multipart/form-data">
+      <label for="name">Nombre</label>
+      <input id="name" name="name" type="text" minlength="2" maxlength="40" placeholder="Escribe tu nombre">
+
+      <label for="email">Correo electrónico</label>
+      <input id="email" name="email" type="text" required aria-describedby="hint-email" placeholder="hola@email.es">
+      <small id="hint-email">Usa un correo válido para confirmar tu cuenta.</small>
+
+      <label for="password">Contraseña</label>
+      <input id="password" name="password" type="password" required minlength="8"
+        placeholder="Mínimo 8, letras y números">
+      <small id="hint-pass">Mín. 8 caracteres, mezcla letras y números.</small>
+
+      <label for="pais">País</label>
+      <select name="pais" id="pais" required>
+        <option value="" disabled selected>Selecciona...</option>
+        <option value="es">España</option>
+        <option value="fr">Francia</option>
+        <option value="bg">Bélgica</option>
+      </select>
+
+
+      <fieldset>
+        <legend>Preferencias</legend>
+        <label><input name="boletin" type="checkbox" value="si">Recibir boletín</label>
+      </fieldset>
+
+      <div class="actions">
+        <button type="reset">Limpiar</button>
+        <button type="submit">Enviar</button>
+      </div>
+
+    </form>
+
+  </div>
+
+</body>
+
+</html>
